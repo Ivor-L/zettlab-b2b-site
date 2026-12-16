@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="780" viewBox="0 0 800 780" role="img" aria-labelledby="title desc">
+  <title id="title">Memo 财务助手 · 本月资金概览（模拟数据，单位：万元）</title>
+  <desc id="desc">账面余额 900，减去受限资金 120，可用 780。本月支出 260，其中采购 110，薪酬 60，物流 40，租金 30，其他 20。</desc>
+  <style>
+    text { font: 24px 'PingFang SC','Microsoft YaHei',sans-serif; fill: #202038 }
+    .title { font-size: 30px; font-weight: 600 }
+    .muted { fill: #60647a; font-size: 21px }
+    .value { font-size: 56px; font-weight: 600; font-variant-numeric: tabular-nums }
+    .accent { fill: #5b3fd3 }
+    .end { text-anchor: end }
+  </style>
+  <rect width="800" height="780" rx="26" fill="#fff"/>
+  <text x="42" y="66" class="title">Memo 财务助手</text>
+  <text x="758" y="65" class="muted end">模拟数据 · 单位：万元</text>
+  <rect x="38" y="105" width="724" height="184" rx="18" fill="#f0edff"/>
+  <g text-anchor="middle">
+    <text x="156" y="166">账面余额</text><text x="156" y="242" class="value">900</text>
+    <text x="276" y="229" class="title">−</text>
+    <text x="400" y="166">受限资金</text><text x="400" y="242" class="value">120</text>
+    <text x="524" y="229" class="title">=</text>
+    <text x="644" y="166" class="accent">可用资金</text><text x="644" y="242" class="value accent">780</text>
+  </g>
+  <text x="44" y="367" class="title">本月支出去向</text>
+  <text x="756" y="367" class="end accent">合计 260</text>
+  <g fill="#987fee">
+    <g transform="translate(44 414)"><text y="24">采购</text><rect x="100" width="506" height="28" rx="6" fill="#5b3fd3"/><text x="712" y="24" class="end">110</text></g>
+    <g transform="translate(44 480)"><text y="24">薪酬</text><rect x="100" width="276" height="28" rx="6"/><text x="712" y="24" class="end">60</text></g>
+    <g transform="translate(44 546)"><text y="24">物流</text><rect x="100" width="184" height="28" rx="6"/><text x="712" y="24" class="end">40</text></g>
+    <g transform="translate(44 612)"><text y="24">租金</text><rect x="100" width="138" height="28" rx="6"/><text x="712" y="24" class="end">30</text></g>
+    <g transform="translate(44 678)"><text y="24">其他</text><rect x="100" width="92" height="28" rx="6"/><text x="712" y="24" class="end">20</text></g>
+  </g>
+</svg>
