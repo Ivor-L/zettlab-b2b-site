@@ -1,0 +1,33 @@
+.report-deck #timeline {padding:19px 0 0;background:#fff;color:#09222b;overflow:hidden;isolation:isolate}
+#timeline h2 {font-size:68px;font-weight:650;line-height:96px;letter-spacing:-.036em;text-align:center}
+.ot-scene {position:relative;height:750px;margin-top:21px}
+.ot-board {position:relative;z-index:2;margin:auto;width:690px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 15px 50px #11375006,0 0 0 1px #173b4406}
+.ot-board header,.ot-board footer {display:flex;align-items:center;justify-content:space-between;padding:0 38px;font-size:15px;color:#687e87}
+.ot-board header {height:54px;background:linear-gradient(115deg,#f6f8f9,#f2f6f7 46%)}
+.ot-board header i {width:10px;height:10px;border-radius:50%;background:#dae3e5;box-shadow:17px 0 #dce5e6,34px 0 #dce5e6}
+.ot-board header h3 {position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:9px;color:#102932;font-weight:600;font-size:21px}
+.ot-board header svg {width:23px;color:#7754e8}
+.ot-board footer {height:48px;font-size:13px;font-variant-numeric:tabular-nums}
+.ot-window {height:474px;overflow:clip;margin:16px 22px 0;mask-image:linear-gradient(transparent,#000 4%,#000 94%,transparent)}
+.ot-track {transition:transform .46s cubic-bezier(.18,.76,.22,1);position:relative}
+.ot-track:before {content:'';position:absolute;top:40px;bottom:40px;width:1px;left:104px;background:#e2eaec}
+.ot-row {display:grid;position:relative;grid-template-columns:82px 44px 50px auto 95px;align-items:center;height:79px;width:100%;text-align:left;border-radius:14px;font-size:18px;font-weight:500}
+.ot-row time {font-size:16px;color:#657881;text-align:center;font-weight:400;font-variant-numeric:tabular-nums}
+.ot-row i {width:8px;height:8px;border-radius:50%;background:#e1e8ea;justify-self:center}
+.ot-row img {width:calc(var(--icon)*.45);height:calc(var(--icon)*.45);object-fit:contain;justify-self:center;transform:translateX(-7px)}
+.ot-row span {line-height:27px}
+.ot-row small {display:block;font-size:14px;line-height:22px;color:#647982;font-weight:400}
+.ot-row em {font-size:13px;font-style:normal;color:#577980;visibility:hidden}
+.ot-row[aria-pressed=true] {background:linear-gradient(90deg,#ebfaff,#f4fcff 52%,#fdfeff)}
+.ot-row[aria-pressed=true] i {height:12px;width:12px;background:#2bb9e7;box-shadow:0 0 0 5px #dcf6ff}
+.ot-row[aria-pressed=true] em {visibility:visible}
+.ot-row:hover {box-shadow:inset 0 0 0 1px #cdeff9}
+.ot-detail {width:306px;position:absolute;margin-left:-153px;z-index:5;background:white;border-radius:16px;text-align:left;padding:9px 15px 12px;transform-origin:50% 0;box-shadow:0 4px 25px #173b4409;pointer-events:none}
+.ot-detail small {font-size:14px;color:#687e87;line-height:20px}
+.ot-detail h3 {font-size:19px;line-height:28px;font-weight:600;margin:2px 0}
+.ot-detail p {font-size:16px;line-height:25px;color:#405b64}
+.ot-logo {position:absolute;left:0;top:0;display:grid;grid-template:100% / 100%;place-items:center;width:92px;height:92px;border-radius:50%;will-change:transform;cursor:pointer}
+.ot-logo img {width:var(--icon);height:var(--icon);object-fit:contain;transition:transform .25s ease;pointer-events:none}
+.ot-logo:hover img,.ot-logo:focus-visible img {transform:scale(1.14)}
+.ot-logo:focus-visible,.ot-row:focus-visible {outline:2px solid #7355d6;outline-offset:-2px}
+@media(prefers-reduced-motion:reduce){.ot-track,.ot-logo img{transition:none}}
